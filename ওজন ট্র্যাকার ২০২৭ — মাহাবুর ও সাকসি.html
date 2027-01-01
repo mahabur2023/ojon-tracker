@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#0f766e" id="metaThemeColor" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="ওজন ট্র্যাকার" />
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAHDElEQVR42u2dzW7bRhSFSVbLmmp2BbLIO9RPkhfIJkCdOLbzA6epC7SNk4WT1BsnRdMu+kjOO2QRoMuK6NIFu3ChCKRIDjlz78xwvgNtIigj6s6nc8+MSSrf+fVVhtBULbK6pgposgpKgAAI+WxhFAHZAARBiBaGAAiRgRAOhBAhGuFAiAyEcCCEAAgRohEZCNHCEAIgBEAorAxECEI4EAIgBECIDIQQDoQACAEQSiMDUQRkAxAEIVoYAiBEBkI4EEIzDNHV8c9pTk95fho+QEATxzcnTJhCzEDVU9DphKn85TQwgEAnLoyehoXRAnTAyHIVVnt/QI8FRp7nLt957Xnyqu+em7/48qpKgYzdRTlipfbmucdD9QmQITqJQGMJky+MipDpubyqEqfHvAijjNytA/3kg57Taa4zytujhmbaxy/faPeTEPeB2uVLhJv2522U4vKqGiiF+mzmO6+0Hah6dmqITmrcmH+peipT6obaAnpijNI9qainwtEDZEjP7qKEnq0MbZYlEIaCuC6sQY+vw/jq2UPzF//9+sIXRuty9UUirWnNd85+VLKf71+ERs8oYoLiyaRopUq6DeiPqWr0OOSmPaYOSZs+5FdKDjRoPwr0SHDj15MGq6dgQj73gdS+Q+bofDw73/znrZPj/ucH31THkDrDkPzkapzSWp289NW8BtFpkGHJmTJGg42sOnlRCncYbxlIunn1oDMNGkOetsIkh9GaoeFN6tmHaAV6nKPT9RZdGPla/M8tA8mlH4/omGAk2tG2m5Dw/IrvRFc/vFRLP1vp+Xh2rkzP4Fu7XQ/217C//nGEaF9tyxc3Jm6k285qUYBAxw9Gmut8yRYmfdq18Pqrhx6T3Rodde0nuWpnXecPfTYgsUcxV++5nrMQGGociRBD/hxovvQM+tCHm3dNUrBNQ9x6JHNiSOG6MNWQsXWG2gx9uHn3mp5Bhpx0rsEjlA/RUo8iUn4aX9n2fHTN0BodLyG65xlBEyIDjaWn/fzaDL759OfYRmZvPyZHGGkjK+ZKz2BDEWXIPLzHzlDcGWiQnq1hqG1CatFn2qcgAwmuvKaFa9FGZhmW3ZsQGcjyi3v9ysHXO2do7BGyD6SXfsZWvP166UZmc4QRJaGk79KqtiKbsYqsrmUfAdjPKHlkSMqEJOc39ftESzeyBBwowr2fRBpZFEkoPgfSWbD4Yii65Vgxl7+l0sj87APxe2GfGWq4ztgN5bAJSriFqa2/1rp958btOzcaT946OdY5PS2uDSF+rafZyNro9NgSIgM1vWfwNfExJJyBYlIgk4cPrUWITkFph2gUtgNhQBgQDoTIQJ1Su/g3iru0koHmQOr8bvNDBkJkoEhMCPsBoOl8QE98IdoXQ41MHTM6ojeYgp/Zmw0ZCJGBEAAh1M5AeU0ImrlEpxgHQgCEAAjFmoHYB5q/alGAIAiCaGGIDITIQCi9DIQDoSRDtOVvHgr9vOi/f/1j89+/+PrL6CxokRo6m4M4xMgSnc1BxDASamFRXRvv9sdWXY3mhB6h0f43IO4Tncn8VK/9mO7nW2ZMuRAdhwXJ/dCzzchyM+10ZNGfOkjVe+zHl/aJKHyIfSD2gea+DyRtP9PeRccewjchNhKR7T4QPYweRgZCZCAUowAIARDyGaK5Lmz+GYhTWhEtDAEQQlsyEEWYfQYSBQiCIIgWhshAiAyEyEAIgmhhiAyEyEAohQzkwYHW14PqnOycgtaVFLpkux+g0K8L0ynK2HfRuQDZ0bskf10YCjhECxvQ8smBiff6NaFp40ubkOH4/TVcPjmY4bXxEyZMjiGbkeUYmjCyfgCKbBkvUSD7MSUYiugOLwohuna4FnPLkKvR3M73qNEM1l+1cIiW52f5+IFNF2/Puv3EOxmkMev2GI0dZLBuy8cPpCfX5x3Kdhfl5K0gL/0+2NbjsRpKGajLhNhUnKzB5jVo/HML0TAUY62KrK51HstH+4P2C0Nj6em0n0f7OtMahAPBkFt6ZrsP1GVCbYbAaCs6hvT01Dn6DGTIEFbUH3oCoSfLsrw8uq9fjtXFb6MSYpiLdi9hub8Uy4f7ykcY4jnR7f0hj+e7BLXIMvj42rOZl0f3vNRodfGehf20dUa3/XhoJt5WYSaf1vkfHCJFJ1h6sizLy8N7fgu0evve/MWJeNKor83y6L7HQ83Lwz3v9Vq9/Z0mNdHIjzx//wuqAD3ROxBWFO9XLi8P9kKrzuodGHWjcxiWW4cIEBhFgc4aoG/Dr93q3R+pQrMX+BHGARAKVlwbj+JfxiMAQsm2MHoYIgMhWhgCIARACI3NQIQghAMhAEIAhMhACOFACIAQAKE0MhBFQDYAQRCihSEAQmQghAMhRIhGOBAiAyEcCCEAQoRoRAZCtDCEAAg5bmE5NUAW+g9ddZyqbYwDKAAAAABJRU5ErkJggg==" />
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIuCmk+CmnOCmqCDgpp/gp43gprDgp43gpq/gpr7gppXgpr7gprAg4Keo4Kem4Keo4KetIOKAlCDgpq7gpr7gprngpr7gpqzgp4HgprAg4KaTIOCmuOCmvuCmleCmuOCmvyIsICJzaG9ydF9uYW1lIjogIuCmk+CmnOCmqCDgpp/gp43gprDgp43gpq/gpr7gppXgpr7gprAiLCAic3RhcnRfdXJsIjogIi4vIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmOGZhZmMiLCAidGhlbWVfY29sb3IiOiAiIzBmNzY2ZSIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFIREVsRVFWUjQydTJkelc3YlJoU0ZTVmJMbW1wMkJiTElPOVJQa2hmSUprQ2RPTGJ6QTZlcEM3U05rNFdUMUJzblJkTXUra2pPTzJRUm9NdUs2TklGdTNDaENLUklEamx6Nzh4d3ZnTnRJaWdqNnM2bmM4K01TU3JmK2ZWVmh0QlVMYks2cGdwb3NncEtnQUFJK1d4aEZBSFpBQVJCaUJhR0FBaVJnUkFPaEJBaEd1RkFpQXlFY0NDRUFBZ1JvaEVaQ05IQ0VBSWdCRUFvckF4RUNFSTRFQUlnQkVDSURJUVFEb1FBQ0FFUVNpTURVUVJrQXhBRUlWb1lBaUJFQmtJNEVFSXpETkhWOGM5cFRrOTVmaG8rUUVBVHh6Y25USmhDekVEVlU5RHBoS244NVRRd2dFQW5Mb3llaG9YUkFuVEF5SElWVm50L1FJOEZScDduTHQ5NTdYbnlxdStlbTcvNDhxcEtnWXpkUlRsaXBmYm11Y2REOVFtUUlUcUpRR01Ka3krTWlwRHB1YnlxRXFmSHZBaWpqTnl0QS8za2c1N1RhYTR6eXR1amhtYmF4eS9mYVBlVEVQZUIydVZMaEp2MjUyMlU0dktxR2lpRittem1PNiswSGFoNmRtcUlUbXJjbUgrcGVpcFQ2b2JhQW5waWpOSTlxYWlud3RFRFpFalA3cUtFbnEwTWJaWWxFSWFDdUM2c1FZK3Z3L2pxMlVQekYvLzkrc0lYUnV0eTlVVWlyV25OZDg1K1ZMS2Y3MStFUnM4b1lvTGl5YVJvcFVxNkRlaVBxV3IwT09TbVBhWU9TWnMrNUZkS0RqUm9Qd3IwU0hEajE1TUdxNmRnUWo3M2dkUytRK2JvZkR3NzMvem5yWlBqL3VjSDMxVEhrRHJEa1B6a2FwelNXcDI4OU5XOEJ0RnBrR0hKbVRKR2c0MnNPbmxSQ25jWWJ4bEl1bm4xb0RNTkdrT2V0c0lraDlHYW9lRk42dG1IYUFWNm5LUFQ5UlpkR1BsYS9NOHRBOG1sSDQvb21HQWsydEcybTVEdy9JcnZSRmMvdkZSTFAxdnArWGgycmt6UDRGdTdYUS8yMTdDLy9uR0VhRjl0eXhjM0ptNmsyODVxVVlCQXh3OUdtdXQ4eVJZbWZkcTE4UHFyaHg2VDNSb2RkZTBudVdwblhlY1BmVFlnc1VjeFYrKzVuck1RR0dvY2lSQkQvaHhvdnZRTSt0Q0htM2ROVXJCTlE5eDZKSE5pU09HNk1OV1FzWFdHMmd4OXVIbjNtcDVCaHB4MHJzRWpsQS9SVW84aVVuNGFYOW4yZkhUTjBCb2RMeUc2NXhsQkV5SURqYVduL2Z6YURMNzU5T2ZZUm1adlB5WkhHR2tqSytaS3oyQkRFV1hJUEx6SHpsRGNHV2lRbnExaHFHMUNhdEZuMnFjZ0F3bXV2S2FGYTlGR1pobVczWnNRR2NqeWkzdjl5c0hYTzJkbzdCR3lENlNYZnNaV3ZQMTY2VVptYzRRUkphR2s3OUtxdGlLYnNZcXNybVVmQWRqUEtIbGtTTXFFSk9jMzlmdEVTemV5QkJ3b3dyMmZSQnBaRkVrb1BnZlNXYkQ0WWlpNjVWZ3hsNytsMHNqODdBUHhlMkdmR1dxNHp0Z041YkFKU3JpRnFhMi8xcnA5NThidE96Y2FUOTQ2T2RZNVBTMnVEU0YrcmFmWnlOcm85TmdTSWdNMXZXZndOZkV4Skp5QllsSWdrNGNQclVXSVRrRnBoMmdVdGdOaFFCZ1FEb1RJUUoxU3UvZzNpcnUwa29IbVFPcjhidk5EQmtKa29FaE1DUHNCb09sOFFFOThJZG9YUTQxTUhUTTZvamVZZ3AvWm13MFpDSkdCRUFBaDFNNUFlVTBJbXJsRXB4Z0hRZ0NFQUFqRm1vSFlCNXEvYWxHQUlBaUNhR0dJRElUSVFDaTlESVFEb1NSRHRPVnZIZ3I5dk9pL2YvMWo4OSsvK1ByTDZDeG9rUm82bTRNNHhNZ1NuYzFCeERBU2FtRlJYUnZ2OXNkV1hZM21oQjZoMGY0M0lPNFRuY244VksvOW1PN25XMlpNdVJBZGh3WEovZEN6emNoeU0rMTBaTkdmT2tqVmUrekhsL2FKS0h5SWZTRDJnZWErRHlSdFA5UGVSY2Nld2pjaE5oS1I3VDRRUFl3ZVJnWkNaQ0FVb3dBSUFSRHlHYUs1TG16K0dZaFRXaEV0REFFUVFsc3lFRVdZZlFZU0JRaUNJSWdXaHNoQWlBeUV5RUFJZ21oaGlBeUV5RUFvaFF6a3dZSFcxNFBxbk95Y2d0YVZGTHBrdXgrZzBLOEwweW5LMkhmUnVRRFowYnNrZjEwWUNqaEVDeHZROHNtQmlmZjZOYUZwNDB1YmtPSDQvVFZjUGptWTRiWHhFeVpNamlHYmtlVVltakN5ZmdDS2JCa3ZVU0Q3TVNVWWl1Z09Md29odW5hNEZuUExrS3ZSM003M3FORU0xbCsxY0lpVzUyZjUrSUZORjIvUHV2M0VPeG1rTWV2MkdJMGRaTEJ1eThjUHBDZlg1eDNLZGhmbDVLMGdMLzArMk5ianNScEtHYWpMaE5oVW5LekI1alZvL0hNTDBUQVVZNjJLcks1MUhzdEgrNFAyQzBOajZlbTBuMGY3T3RNYWhBUEJrRnQ2WnJzUDFHVkNiWWJBYUNzNmh2VDAxRG42REdUSUVGYlVIM29Db1NmTHNydzh1cTlmanRYRmI2TVNZcGlMZGk5aHViOFV5NGY3eWtjWTRqblI3ZjBoaitlN0JMWElNdmo0MnJPWmwwZjN2TlJvZGZHZWhmMjBkVWEzL1hob0p0NVdZU2FmMXZrZkhDSkZKMWg2c2l6THk4TjdmZ3UwZXZ2ZS9NV0plTktvcjgzeTZMN0hRODNMd3ozdjlWcTkvWjBtTmRISWp6eC8vd3VxQUQzUk94QldGTzlYTGk4UDlrS3J6dW9kR0hXamN4aVdXNGNJRUJoRmdjNGFvRy9EcjkzcTNSK3BRck1YK0JIR0FSQUtWbHdiaitKZnhpTUFRc20yTUhvWUlnTWhXaGdDSUFSQUNJM05RSVFnaEFNaEFFSUFoTWhBQ09GQUNJQVFBS0UwTWhCRlFEWUFRUkNpaFNFQVFtUWdoQU1oUkloR09CQWlBeUVjQ0NFQVFvUm9SQVpDdERDRUFBZzVibUU1TlVBVytnOWRkWnlxYll3REtBQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmcifV19" />
+<title>ওজন ট্র্যাকার ২০২৭ — মাহাবুর ও সাকসি</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --text: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-soft: #ccfbf1;
+    --primary-tint: #f0fdfa;
+    --good: #15803d;
+    --good-soft: #dcfce7;
+    --warn: #b45309;
+    --warn-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --radius: 18px;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+
+  body.profile-wife {
+    --primary: #be185d;
+    --primary-dark: #9d174d;
+    --primary-soft: #fce7f3;
+    --primary-tint: #fdf2f8;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Kalpurush', 'SolaimanLipi', 'Noto Sans Bengali', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: 88px;
+  }
+
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(248, 250, 252, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 14px 10px;
+  }
+
+  .header-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.14);
+    transition: background 0.2s ease;
+  }
+
+  .brand-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-sub {
+    margin: 1px 0 0;
+    font-size: 0.76rem;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .profile-switch {
+    display: inline-flex;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    flex-shrink: 0;
+  }
+
+  .profile-btn {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 5px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.15s ease;
+  }
+
+  .profile-btn.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
+  }
+
+  .container {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 14px 14px 0;
+  }
+
+  .view {
+    display: none;
+    animation: fadeIn 0.18s ease;
+  }
+
+  .view.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+    transition: background 0.25s ease;
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hero-label {
+    font-size: 0.8rem;
+    opacity: 0.92;
+  }
+
+  .hero-weight {
+    font-size: 2.15rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 2px 0;
+  }
+
+  .hero-weight span {
+    font-size: 1rem;
+    font-weight: 600;
+    opacity: 0.9;
+  }
+
+  .hero-meta {
+    font-size: 0.78rem;
+    opacity: 0.9;
+  }
+
+  .status-pill {
+    font-size: 0.72rem;
+    font-weight: 800;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .hero-stat {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .hero-stat-val {
+    font-size: 0.98rem;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  .hero-stat-lbl {
+    font-size: 0.7rem;
+    opacity: 0.9;
+    margin-top: 2px;
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 15px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+  }
+
+  .card-title {
+    margin: 0 0 8px;
+    font-size: 1rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .card-sub {
+    margin: 0 0 12px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  /* Form */
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .field {
+    margin-bottom: 10px;
+  }
+
+  .field label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .field input, .field select {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 0.96rem;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  .field input:focus, .field select:focus {
+    outline: 2px solid var(--primary-soft);
+    border-color: var(--primary);
+    background: #fff;
+  }
+
+  .btn {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 800;
+    padding: 10px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.15s ease;
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  .btn-danger {
+    background: var(--danger-soft);
+    border-color: #fecaca;
+    color: var(--danger);
+  }
+
+  .btn-sm {
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    border-radius: 10px;
+  }
+
+  .btn-block {
+    width: 100%;
+  }
+
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Range chips */
+  .chips {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    scrollbar-width: none;
+  }
+
+  .chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chip {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .chip.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  /* Chart */
+  .chart-box {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 8px;
+    overflow: hidden;
+  }
+
+  .chart-box svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .chart-tooltip {
+    margin-top: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text);
+    background: var(--primary-tint);
+    border: 1px solid var(--primary-soft);
+    border-radius: 10px;
+    padding: 7px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+    font-size: 0.74rem;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dot-actual {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: inline-block;
+  }
+
+  .dot-carried {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--primary);
+    display: inline-block;
+  }
+
+  .line-target {
+    width: 14px;
+    height: 0;
+    border-top: 2px dashed #d97706;
+    display: inline-block;
+  }
+
+  /* History rows */
+  .record-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .record-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+
+  .record-item.carried {
+    background: #f8fafc;
+    border-style: dashed;
+  }
+
+  .rec-left {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .rec-date {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .rec-sub {
+    font-size: 0.76rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+  }
+
+  .badge {
+    font-size: 0.68rem;
+    font-weight: 800;
+    padding: 1px 7px;
+    border-radius: 999px;
+  }
+
+  .badge-actual {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+  }
+
+  .badge-carried {
+    background: var(--warn-soft);
+    color: var(--warn);
+  }
+
+  .rec-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .rec-weight {
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-align: right;
+  }
+
+  .rec-diff {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-align: right;
+  }
+
+  .diff-down { color: var(--good); }
+  .diff-up { color: var(--danger); }
+  .diff-flat { color: var(--muted); }
+
+  .icon-btn {
+    border: 0;
+    background: var(--surface-2);
+    color: var(--muted);
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    padding: 0;
+  }
+
+  /* Compare summary */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .compare-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    background: var(--bg);
+  }
+
+  .compare-name {
+    font-size: 0.84rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .compare-val {
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.15;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 24px 12px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    background: var(--bg);
+    border: 1px dashed var(--line);
+    border-radius: 14px;
+  }
+
+  /* Bottom Nav */
+  .bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line);
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  }
+
+  .bottom-nav-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+
+  .nav-btn {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 6px 4px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .nav-btn.active {
+    color: var(--primary);
+    background: var(--primary-tint);
+  }
+
+  .nav-icon {
+    font-size: 1.12rem;
+    line-height: 1.1;
+  }
+
+  /* Modal & Toast */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: rgba(15, 23, 42, 0.46);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal {
+    width: 100%;
+    max-width: 500px;
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+  }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 82px;
+    transform: translateX(-50%) translateY(16px);
+    background: #0f172a;
+    color: #fff;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 9px 16px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s ease;
+    z-index: 80;
+    white-space: nowrap;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body class="profile-me">
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">⚖️</div>
+      <div style="min-width:0">
+        <h1 class="brand-title">ওজন ট্র্যাকার ২০২৭</h1>
+        <p class="brand-sub" id="activeProfileSub">বর্তমান একাউন্ট: মাহাবুর মল্লিক</p>
+      </div>
+    </div>
+    <div class="profile-switch" role="tablist" aria-label="একাউন্ট পরিবর্তন">
+      <button type="button" class="profile-btn active" id="switchMeBtn" data-profile="me">মাহাবুর</button>
+      <button type="button" class="profile-btn" id="switchWifeBtn" data-profile="wife">সাকসি</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- VIEW 1: ENTRY & SUMMARY -->
+  <section class="view active" id="view-entry">
+    <div class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-label" id="heroNameLabel">মাহাবুর মল্লিক-এর বর্তমান ওজন</div>
+          <div class="hero-weight" id="heroWeight">— <span>কেজি</span></div>
+          <div class="hero-meta" id="heroMeta">প্রথম ওজন বসিয়ে শুরু করুন</div>
+        </div>
+        <div class="status-pill" id="heroBadge">নতুন</div>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroStartChange">—</div>
+          <div class="hero-stat-lbl">শুরু থেকে</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroTargetLeft">—</div>
+          <div class="hero-stat-lbl">লক্ষ্য থেকে বাকি</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" id="heroBmi">—</div>
+          <div class="hero-stat-lbl">BMI</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span id="entryFormTitle">➕ আজকের ওজন লিখুন</span>
+        <span class="badge badge-actual" id="entryProfileChip">মাহাবুর মল্লিক</span>
+      </div>
+      <div class="field-row">
+        <div class="field" style="margin-bottom:0">
+          <label for="entryDate">তারিখ</label>
+          <input type="date" id="entryDate" />
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="entryWeight">ওজন (কেজি)</label>
+          <input type="number" id="entryWeight" step="0.1" min="20" max="250" placeholder="যেমন: 68.5" inputmode="decimal" />
+        </div>
+      </div>
+      <div class="field" style="margin-top:10px">
+        <label for="entryNote">ছোট নোট (ঐচ্ছিক)</label>
+        <input type="text" id="entryNote" placeholder="যেমন: সকালে খালি পেটে" />
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="saveEntryBtn">ওজন সেভ করুন</button>
+      <p class="card-sub" style="margin:8px 0 0;font-size:0.78rem">💡 কোনোদিন ওজন না বসালে গ্রাফ ও রেকর্ডে স্বয়ংক্রিয়ভাবে আগের দিনের ওজনই দেখানো হবে।</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">👥 দুজনের একনজরে অবস্থা</div>
+      <div class="compare-grid" id="compareCards"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: GRAPH -->
+  <section class="view" id="view-graph">
+    <div class="card">
+      <div class="card-title">
+        <span id="graphTitle">📈 ওজনের গ্রাফ</span>
+        <span class="badge badge-actual" id="graphProfileChip">মাহাবুর মল্লিক</span>
+      </div>
+      <div class="chips" id="rangeChips">
+        <button type="button" class="chip" data-range="7">৭ দিন</button>
+        <button type="button" class="chip active" data-range="30">৩০ দিন</button>
+        <button type="button" class="chip" data-range="90">৯০ দিন</button>
+        <button type="button" class="chip" data-range="all">সব</button>
+      </div>
+      <div class="chart-box" id="chartBox"></div>
+      <div class="chart-tooltip hidden" id="chartTooltip">
+        <span id="ttLeft">—</span>
+        <span id="ttRight">—</span>
+      </div>
+      <div class="legend-row">
+        <span class="legend-item"><span class="dot-actual"></span> আসল এন্ট্রি</span>
+        <span class="legend-item"><span class="dot-carried"></span> আগের থেকে নেওয়া</span>
+        <span class="legend-item"><span class="line-target"></span> লক্ষ্য ওজন</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">📊 এই সময়ের সারসংক্ষেপ</div>
+      <div class="compare-grid" id="rangeSummaryGrid"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: HISTORY RECORDS -->
+  <section class="view" id="view-history">
+    <div class="card">
+      <div class="card-title">
+        <span>🗓️ দৈনিক রেকর্ড</span>
+        <span class="badge badge-actual" id="historyProfileChip">মাহাবুর মল্লিক</span>
+      </div>
+      <div class="chips">
+        <button type="button" class="chip active" id="filterAllDaysBtn" data-hfilter="all">সব দিন (আগের ওজনসহ)</button>
+        <button type="button" class="chip" id="filterActualBtn" data-hfilter="actual">শুধু আসল এন্ট্রি</button>
+      </div>
+      <div id="historyContainer" class="record-list"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: SETTINGS & BACKUP -->
+  <section class="view" id="view-settings">
+    <div class="card">
+      <div class="card-title">👤 দুজনের একাউন্ট সেটিংস</div>
+      <p class="card-sub">নাম, লক্ষ্য ওজন (কেজি) এবং উচ্চতা (সেমি — BMI দেখার জন্য ঐচ্ছিক) বদলাতে পারেন।</p>
+      <div class="field-row">
+        <div class="field">
+          <label for="meNameInput">আমার নাম</label>
+          <input type="text" id="meNameInput" placeholder="মাহাবুর মল্লিক" />
+        </div>
+        <div class="field">
+          <label for="meTargetInput">আমার লক্ষ্য (কেজি)</label>
+          <input type="number" id="meTargetInput" step="0.1" min="20" max="250" placeholder="ঐচ্ছিক" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="meHeightInput">আমার উচ্চতা (সেমি, BMI-এর জন্য)</label>
+        <input type="number" id="meHeightInput" step="1" min="100" max="230" placeholder="যেমন: 170" />
+      </div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:14px 0" />
+      <div class="field-row">
+        <div class="field">
+          <label for="wifeNameInput">স্ত্রীর নাম</label>
+          <input type="text" id="wifeNameInput" placeholder="সাকসি সুলতানা" />
+        </div>
+        <div class="field">
+          <label for="wifeTargetInput">স্ত্রীর লক্ষ্য (কেজি)</label>
+          <input type="number" id="wifeTargetInput" step="0.1" min="20" max="250" placeholder="ঐচ্ছিক" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="wifeHeightInput">স্ত্রীর উচ্চতা (সেমি, BMI-এর জন্য)</label>
+        <input type="number" id="wifeHeightInput" step="1" min="100" max="230" placeholder="যেমন: 158" />
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="saveProfilesBtn">সেটিংস সেভ করুন</button>
+    </div>
+
+    <div class="card">
+      <div class="card-title">💾 ডেটা ব্যাকআপ ও রিস্টোর</div>
+      <p class="card-sub">সব রেকর্ড কেবল আপনার ফোনেই সেভ থাকে। ফোন বদলালে ব্যাকআপ রেখে নিন।</p>
+      <div class="btn-row">
+        <button type="button" class="btn" id="exportJsonBtn">ব্যাকআপ (.json)</button>
+        <button type="button" class="btn" id="exportCsvBtn">Excel শিট (.csv)</button>
+        <button type="button" class="btn" id="importJsonBtn">রিস্টোর</button>
+        <input type="file" id="importFileInput" accept=".json,application/json" class="hidden" />
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">📲 ফোনের হোম স্ক্রিনে রাখা</div>
+      <p class="card-sub" style="margin-bottom:0">আপনার আগের <strong>আমার আমি</strong> অ্যাপের মতোই এই ফাইলটি <strong>`index.html`</strong> নামে একটি নতুন GitHub রিপোজিটরিতে আপলোড করে GitHub Pages চালু করলেই Chrome-এ <strong>“Add to Home screen”</strong> অপশন পাবেন।</p>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav" aria-label="মূল মেনু">
+  <div class="bottom-nav-inner">
+    <button type="button" class="nav-btn active" data-tab="entry">
+      <span class="nav-icon">⚖️</span>
+      <span>এন্ট্রি</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="graph">
+      <span class="nav-icon">📈</span>
+      <span>গ্রাফ</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="history">
+      <span class="nav-icon">🗓️</span>
+      <span>রেকর্ড</span>
+    </button>
+    <button type="button" class="nav-btn" data-tab="settings">
+      <span class="nav-icon">⚙️</span>
+      <span>সেটিংস</span>
+    </button>
+  </div>
+</nav>
+
+<div class="modal-backdrop" id="confirmModal">
+  <div class="modal">
+    <h2 class="card-title" style="margin-bottom:6px">রেকর্ড মুছবেন?</h2>
+    <p class="card-sub" id="confirmText">এই দিনের আসল ওজন এন্ট্রিটি মুছে ফেলা হবে।</p>
+    <div class="btn-row" style="justify-content:flex-end">
+      <button type="button" class="btn" id="confirmCancelBtn">বাতিল</button>
+      <button type="button" class="btn btn-danger" id="confirmOkBtn">হ্যাঁ, মুছুন</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function() {
+  'use strict';
+
+  const STORAGE_KEY = 'weight_tracker_2027_v1';
+  const BN_DIGITS = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  const BN_MONTHS = ['জানু','ফেব','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগ','সেপ','অক্টো','নভে','ডিসে'];
+
+  function toBn(val) {
+    return String(val).replace(/\d/g, d => BN_DIGITS[d]);
+  }
+
+  function formatWeight(w) {
+    if (w === null || w === undefined || isNaN(w)) return '—';
+    return toBn(Number(w).toFixed(1));
+  }
+
+  function getTodayIso() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+
+  function parseIso(iso) {
+    const [y, m, d] = iso.split('-').map(Number);
+    return new Date(y, (m || 1) - 1, d || 1);
+  }
+
+  function toIso(dateObj) {
+    return `${dateObj.getFullYear()}-${String(dateObj.getMonth() + 1).padStart(2, '0')}-${String(dateObj.getDate()).padStart(2, '0')}`;
+  }
+
+  function formatShortDate(iso) {
+    const d = parseIso(iso);
+    return `${toBn(d.getDate())} ${BN_MONTHS[d.getMonth()]}`;
+  }
+
+  function formatFullDate(iso) {
+    const d = parseIso(iso);
+    return `${toBn(d.getDate())} ${BN_MONTHS[d.getMonth()]} ${toBn(d.getFullYear())}`;
+  }
+
+  function defaultState() {
+    return {
+      activeProfile: 'me',
+      profiles: {
+        me: {
+          name: 'মাহাবুর মল্লিক',
+          target: null,
+          heightCm: null,
+          entries: {}
+        },
+        wife: {
+          name: 'সাকসি সুলতানা',
+          target: null,
+          heightCm: null,
+          entries: {}
+        }
+      }
+    };
+  }
+
+  function loadState() {
+    const fallback = defaultState();
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object' || !parsed.profiles) return fallback;
+      return {
+        activeProfile: parsed.activeProfile === 'wife' ? 'wife' : 'me',
+        profiles: {
+          me: {
+            name: (!parsed.profiles.me?.name || parsed.profiles.me.name === 'আমি') ? 'মাহাবুর মল্লিক' : parsed.profiles.me.name,
+            target: parsed.profiles.me?.target ? Number(parsed.profiles.me.target) : null,
+            heightCm: parsed.profiles.me?.heightCm ? Number(parsed.profiles.me.heightCm) : null,
+            entries: parsed.profiles.me?.entries && typeof parsed.profiles.me.entries === 'object' ? parsed.profiles.me.entries : {}
+          },
+          wife: {
+            name: (!parsed.profiles.wife?.name || parsed.profiles.wife.name === 'আমার স্ত্রী') ? 'সাকসি সুলতানা' : parsed.profiles.wife.name,
+            target: parsed.profiles.wife?.target ? Number(parsed.profiles.wife.target) : null,
+            heightCm: parsed.profiles.wife?.heightCm ? Number(parsed.profiles.wife.heightCm) : null,
+            entries: parsed.profiles.wife?.entries && typeof parsed.profiles.wife.entries === 'object' ? parsed.profiles.wife.entries : {}
+          }
+        }
+      };
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  let state = loadState();
+  let activeTab = 'entry';
+  let activeRange = '30';
+  let historyFilter = 'all';
+  let confirmCb = null;
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {
+      // ignore storage errors
+    }
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // Build carry-forward daily series from first entry up to max(today, last entry)
+  function buildDailySeries(profile) {
+    const entries = profile.entries || {};
+    const keys = Object.keys(entries).filter(k => entries[k] && !isNaN(Number(entries[k].weight))).sort();
+    if (keys.length === 0) return [];
+
+    const firstDate = parseIso(keys[0]);
+    const todayIso = getTodayIso();
+    const lastKey = keys[keys.length - 1];
+    const endDate = parseIso(lastKey > todayIso ? lastKey : todayIso);
+
+    const series = [];
+    let lastWeight = null;
+    const cursor = new Date(firstDate.getTime());
+    let safety = 0;
+
+    while (cursor <= endDate && safety < 2000) {
+      const iso = toIso(cursor);
+      if (entries[iso] && !isNaN(Number(entries[iso].weight))) {
+        lastWeight = Number(entries[iso].weight);
+        series.push({
+          date: iso,
+          weight: lastWeight,
+          note: entries[iso].note || '',
+          isCarried: false
+        });
+      } else if (lastWeight !== null) {
+        series.push({
+          date: iso,
+          weight: lastWeight,
+          note: '',
+          isCarried: true
+        });
+      }
+      cursor.setDate(cursor.getDate() + 1);
+      safety++;
+    }
+    return series;
+  }
+
+  function filterSeriesByRange(series, range) {
+    if (range === 'all' || series.length === 0) return series;
+    const n = parseInt(range, 10);
+    if (isNaN(n) || series.length <= n) return series;
+    return series.slice(series.length - n);
+  }
+
+  function getProfileStats(profile) {
+    const series = buildDailySeries(profile);
+    if (series.length === 0) {
+      return { hasData: false };
+    }
+    const start = series[0];
+    const latest = series[series.length - 1];
+    const actualCount = series.filter(x => !x.isCarried).length;
+    const diffStart = latest.weight - start.weight;
+    const targetLeft = profile.target ? latest.weight - profile.target : null;
+    let bmi = null;
+    if (profile.heightCm && profile.heightCm > 0) {
+      const hm = profile.heightCm / 100;
+      bmi = latest.weight / (hm * hm);
+    }
+    return {
+      hasData: true,
+      start,
+      latest,
+      actualCount,
+      diffStart,
+      targetLeft,
+      bmi,
+      series
+    };
+  }
+
+  function applyTheme() {
+    const isWife = state.activeProfile === 'wife';
+    document.body.classList.toggle('profile-wife', isWife);
+    document.body.classList.toggle('profile-me', !isWife);
+    document.getElementById('metaThemeColor').setAttribute('content', isWife ? '#be185d' : '#0f766e');
+
+    const meName = state.profiles.me.name || 'মাহাবুর মল্লিক';
+    const wifeName = state.profiles.wife.name || 'সাকসি সুলতানা';
+    document.getElementById('switchMeBtn').textContent = meName.split(' ')[0];
+    document.getElementById('switchWifeBtn').textContent = wifeName.split(' ')[0];
+    document.getElementById('switchMeBtn').classList.toggle('active', !isWife);
+    document.getElementById('switchWifeBtn').classList.toggle('active', isWife);
+
+    const activeName = isWife ? wifeName : meName;
+    document.getElementById('activeProfileSub').textContent = `বর্তমান একাউন্ট: ${activeName}`;
+    document.getElementById('entryProfileChip').textContent = activeName;
+    document.getElementById('graphProfileChip').textContent = activeName;
+    document.getElementById('historyProfileChip').textContent = activeName;
+  }
+
+  function renderEntryView() {
+    const profile = state.profiles[state.activeProfile];
+    const stats = getProfileStats(profile);
+
+    document.getElementById('heroNameLabel').textContent = `${profile.name}-এর বর্তমান ওজন`;
+
+    if (!stats.hasData) {
+      document.getElementById('heroWeight').innerHTML = '— <span>কেজি</span>';
+      document.getElementById('heroMeta').textContent = 'নিচে প্রথম দিনের ওজন লিখে সেভ করুন';
+      document.getElementById('heroBadge').textContent = 'শুরু করুন';
+      document.getElementById('heroStartChange').textContent = '—';
+      document.getElementById('heroTargetLeft').textContent = profile.target ? `লক্ষ্য ${formatWeight(profile.target)}` : '—';
+      document.getElementById('heroBmi').textContent = '—';
+    } else {
+      const { latest, diffStart, targetLeft, bmi } = stats;
+      document.getElementById('heroWeight').innerHTML = `${formatWeight(latest.weight)} <span>কেজি</span>`;
+      document.getElementById('heroMeta').textContent = latest.isCarried
+        ? `${formatFullDate(latest.date)} • আগের ওজনই রাখা হয়েছে`
+        : `${formatFullDate(latest.date)} • আসল এন্ট্রি`;
+      document.getElementById('heroBadge').textContent = latest.isCarried ? 'আগের ওজন' : 'আজকের এন্ট্রি';
+
+      const sign = diffStart > 0.01 ? '+' : '';
+      document.getElementById('heroStartChange').textContent = `${sign}${formatWeight(diffStart)} কেজি`;
+
+      if (targetLeft === null) {
+        document.getElementById('heroTargetLeft').textContent = 'সেট নেই';
+      } else if (Math.abs(targetLeft) < 0.05) {
+        document.getElementById('heroTargetLeft').textContent = 'অর্জিত 🎉';
+      } else {
+        document.getElementById('heroTargetLeft').textContent = `${formatWeight(Math.abs(targetLeft))} কেজি`;
+      }
+
+      document.getElementById('heroBmi').textContent = bmi ? toBn(bmi.toFixed(1)) : 'সেট নেই';
+    }
+
+    // Pre-fill existing entry if user picks a date already recorded
+    const dateInput = document.getElementById('entryDate');
+    if (!dateInput.value) dateInput.value = getTodayIso();
+    const existing = profile.entries[dateInput.value];
+    document.getElementById('entryFormTitle').textContent = existing ? '✎ এই দিনের ওজন আপডেট করুন' : '➕ আজকের ওজন লিখুন';
+
+    // Compare both profiles
+    const cmp = document.getElementById('compareCards');
+    cmp.innerHTML = '';
+    ['me', 'wife'].forEach(key => {
+      const p = state.profiles[key];
+      const st = getProfileStats(p);
+      const card = document.createElement('div');
+      card.className = 'compare-card';
+      card.style.cursor = 'pointer';
+      const color = key === 'wife' ? '#be185d' : '#0f766e';
+      card.innerHTML = `<div class="compare-name" style="color:${color}">${p.name}</div>`
+        + `<div class="compare-val">${st.hasData ? formatWeight(st.latest.weight) + ' <span style="font-size:0.8rem;font-weight:600;color:#475569">কেজি</span>' : '—'}</div>`
+        + `<div style="font-size:0.74rem;color:#475569;margin-top:3px">${st.hasData ? `মোট ${toBn(st.actualCount)}টি এন্ট্রি` : 'এখনো কোনো এন্ট্রি নেই'}</div>`;
+      card.addEventListener('click', () => {
+        state.activeProfile = key;
+        saveState();
+        renderAll();
+      });
+      cmp.appendChild(card);
+    });
+  }
+
+  function renderGraphView() {
+    const profile = state.profiles[state.activeProfile];
+    const fullSeries = buildDailySeries(profile);
+    const series = filterSeriesByRange(fullSeries, activeRange);
+    const box = document.getElementById('chartBox');
+    const tt = document.getElementById('chartTooltip');
+    const sumGrid = document.getElementById('rangeSummaryGrid');
+
+    tt.classList.add('hidden');
+    sumGrid.innerHTML = '';
+
+    if (series.length === 0) {
+      box.innerHTML = '<div class="empty-state" style="height:100%;display:flex;align-items:center;justify-content:center">গ্রাফ দেখার জন্য অন্তত ১টি ওজন এন্ট্রি করুন।</div>';
+      return;
+    }
+
+    const weights = series.map(x => x.weight);
+    if (profile.target) weights.push(profile.target);
+    const rawMin = Math.min(...weights);
+    const rawMax = Math.max(...weights);
+    const pad = Math.max(1, (rawMax - rawMin) * 0.18);
+    const yMin = Math.max(0, Math.floor((rawMin - pad) * 2) / 2);
+    const yMax = Math.ceil((rawMax + pad) * 2) / 2;
+    const ySpan = Math.max(1, yMax - yMin);
+
+    const W = 500;
+    const H = 210;
+    const mL = 42, mR = 14, mT = 18, mB = 30;
+    const pW = W - mL - mR;
+    const pH = H - mT - mB;
+
+    const xAt = (i) => series.length === 1 ? mL + pW / 2 : mL + (i / (series.length - 1)) * pW;
+    const yAt = (w) => mT + ((yMax - w) / ySpan) * pH;
+
+    const accent = state.activeProfile === 'wife' ? '#be185d' : '#0f766e';
+    const fillSoft = state.activeProfile === 'wife' ? 'rgba(190,24,93,0.12)' : 'rgba(15,118,110,0.12)';
+
+    let gridSvg = '';
+    const ticks = 4;
+    for (let i = 0; i <= ticks; i++) {
+      const val = yMin + (ySpan * i) / ticks;
+      const y = yAt(val);
+      gridSvg += `<line x1="${mL}" y1="${y}" x2="${W - mR}" y2="${y}" stroke="#e2e8f0" stroke-width="1" />`;
+      gridSvg += `<text x="${mL - 6}" y="${y + 4}" text-anchor="end" font-size="11" fill="#64748b" font-weight="700">${formatWeight(val)}</text>`;
+    }
+
+    // Target line
+    let targetSvg = '';
+    if (profile.target && profile.target >= yMin && profile.target <= yMax) {
+      const ty = yAt(profile.target);
+      targetSvg = `<line x1="${mL}" y1="${ty}" x2="${W - mR}" y2="${ty}" stroke="#d97706" stroke-width="1.8" stroke-dasharray="6,4" />`
+        + `<text x="${W - mR - 2}" y="${ty - 4}" text-anchor="end" font-size="10" fill="#b45309" font-weight="800">লক্ষ্য ${formatWeight(profile.target)}</text>`;
+    }
+
+    const pts = series.map((p, i) => `${xAt(i).toFixed(1)},${yAt(p.weight).toFixed(1)}`);
+    const linePath = series.length > 1 ? `M ${pts.join(' L ')}` : '';
+    const areaPath = series.length > 1
+      ? `M ${xAt(0).toFixed(1)},${(mT + pH).toFixed(1)} L ${pts.join(' L ')} L ${xAt(series.length - 1).toFixed(1)},${(mT + pH).toFixed(1)} Z`
+      : '';
+
+    // X labels (max 5 labels)
+    let xLabelSvg = '';
+    const step = Math.max(1, Math.ceil(series.length / 5));
+    series.forEach((p, i) => {
+      if (i === 0 || i === series.length - 1 || i % step === 0) {
+        xLabelSvg += `<text x="${xAt(i)}" y="${H - 8}" text-anchor="middle" font-size="10.5" fill="#64748b" font-weight="700">${formatShortDate(p.date)}</text>`;
+      }
+    });
+
+    // Dots
+    let dotsSvg = '';
+    series.forEach((p, i) => {
+      const cx = xAt(i);
+      const cy = yAt(p.weight);
+      const r = p.isCarried ? 3.8 : (series.length > 45 ? 3.8 : 5);
+      const fill = p.isCarried ? '#ffffff' : accent;
+      const strokeW = p.isCarried ? 2 : 1.5;
+      dotsSvg += `<circle class="pt-dot" data-idx="${i}" cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" stroke="${accent}" stroke-width="${strokeW}" style="cursor:pointer" />`;
+    });
+
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">`
+      + gridSvg
+      + targetSvg
+      + (areaPath ? `<path d="${areaPath}" fill="${fillSoft}" />` : '')
+      + (linePath ? `<path d="${linePath}" fill="none" stroke="${accent}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />` : '')
+      + xLabelSvg
+      + dotsSvg
+      + `</svg>`;
+
+    box.querySelectorAll('.pt-dot').forEach(dot => {
+      dot.addEventListener('click', () => {
+        const p = series[Number(dot.dataset.idx)];
+        if (!p) return;
+        document.getElementById('ttLeft').textContent = formatFullDate(p.date);
+        document.getElementById('ttRight').textContent = `${formatWeight(p.weight)} কেজি (${p.isCarried ? 'আগের থেকে নেওয়া' : 'আসল এন্ট্রি'})`;
+        tt.classList.remove('hidden');
+      });
+    });
+
+    // Summary stats
+    const minW = Math.min(...series.map(x => x.weight));
+    const maxW = Math.max(...series.map(x => x.weight));
+    const avgW = series.reduce((a, b) => a + b.weight, 0) / series.length;
+    const change = series[series.length - 1].weight - series[0].weight;
+
+    const cards = [
+      { label: 'সর্বনিম্ন ওজন', val: `${formatWeight(minW)} কেজি` },
+      { label: 'সর্বোচ্চ ওজন', val: `${formatWeight(maxW)} কেজি` },
+      { label: 'গড় ওজন', val: `${formatWeight(avgW)} কেজি` },
+      { label: 'মোট পরিবর্তন', val: `${change > 0.01 ? '+' : ''}${formatWeight(change)} কেজি` }
+    ];
+    cards.forEach(c => {
+      const el = document.createElement('div');
+      el.className = 'compare-card';
+      el.innerHTML = `<div style="font-size:0.75rem;color:#475569;font-weight:700">${c.label}</div><div style="font-size:1.12rem;font-weight:800;margin-top:2px">${c.val}</div>`;
+      sumGrid.appendChild(el);
+    });
+  }
+
+  function renderHistoryView() {
+    const profile = state.profiles[state.activeProfile];
+    const series = buildDailySeries(profile);
+    const list = document.getElementById('historyContainer');
+    list.innerHTML = '';
+
+    if (series.length === 0) {
+      list.innerHTML = '<div class="empty-state">এখনো কোনো ওজন রেকর্ড করা হয়নি।</div>';
+      return;
+    }
+
+    const withDiff = series.map((item, i) => ({
+      ...item,
+      diff: i > 0 ? item.weight - series[i - 1].weight : 0
+    }));
+
+    const rows = (historyFilter === 'actual' ? withDiff.filter(x => !x.isCarried) : withDiff).slice().reverse();
+
+    rows.forEach(row => {
+      const el = document.createElement('div');
+      el.className = 'record-item' + (row.isCarried ? ' carried' : '');
+
+      const left = document.createElement('div');
+      left.className = 'rec-left';
+      left.innerHTML = `<div class="rec-date">${formatFullDate(row.date)}</div>`
+        + `<div class="rec-sub"><span class="badge ${row.isCarried ? 'badge-carried' : 'badge-actual'}">${row.isCarried ? 'আগের থেকে নেওয়া' : 'আসল এন্ট্রি'}</span>`
+        + (row.note ? `<span>${row.note}</span>` : '')
+        + `</div>`;
+
+      const right = document.createElement('div');
+      right.className = 'rec-right';
+
+      const wWrap = document.createElement('div');
+      let diffCls = 'diff-flat';
+      let diffTxt = '—';
+      if (Math.abs(row.diff) >= 0.05) {
+        diffCls = row.diff < 0 ? 'diff-down' : 'diff-up';
+        diffTxt = `${row.diff > 0 ? '+' : ''}${formatWeight(row.diff)} কেজি`;
+      }
+      wWrap.innerHTML = `<div class="rec-weight">${formatWeight(row.weight)} কেজি</div><div class="rec-diff ${diffCls}">${row.isCarried ? 'পরিবর্তন নেই' : diffTxt}</div>`;
+
+      const editBtn = document.createElement('button');
+      editBtn.type = 'button';
+      editBtn.className = 'icon-btn';
+      editBtn.title = row.isCarried ? 'এই দিনের ওজন বসান' : 'সম্পাদনা';
+      editBtn.textContent = row.isCarried ? '＋' : '✎';
+      editBtn.addEventListener('click', () => {
+        document.getElementById('entryDate').value = row.date;
+        document.getElementById('entryWeight').value = row.isCarried ? '' : String(row.weight);
+        document.getElementById('entryNote').value = row.note || '';
+        switchTab('entry');
+        document.getElementById('entryWeight').focus();
+      });
+
+      right.appendChild(wWrap);
+      right.appendChild(editBtn);
+
+      if (!row.isCarried) {
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'icon-btn';
+        delBtn.title = 'মুছুন';
+        delBtn.textContent = '×';
+        delBtn.addEventListener('click', () => {
+          document.getElementById('confirmText').textContent = `${formatFullDate(row.date)}-এর ${formatWeight(row.weight)} কেজি এন্ট্রিটি মুছে ফেলবেন?`;
+          confirmCb = () => {
+            delete profile.entries[row.date];
+            saveState();
+            renderAll();
+            showToast('এন্ট্রি মুছে ফেলা হয়েছে');
+          };
+          document.getElementById('confirmModal').classList.add('open');
+        });
+        right.appendChild(delBtn);
+      }
+
+      el.appendChild(left);
+      el.appendChild(right);
+      list.appendChild(el);
+    });
+  }
+
+  function renderSettingsView() {
+    document.getElementById('meNameInput').value = state.profiles.me.name || '';
+    document.getElementById('meTargetInput').value = state.profiles.me.target ?? '';
+    document.getElementById('meHeightInput').value = state.profiles.me.heightCm ?? '';
+    document.getElementById('wifeNameInput').value = state.profiles.wife.name || '';
+    document.getElementById('wifeTargetInput').value = state.profiles.wife.target ?? '';
+    document.getElementById('wifeHeightInput').value = state.profiles.wife.heightCm ?? '';
+  }
+
+  function renderAll() {
+    applyTheme();
+    renderEntryView();
+    renderGraphView();
+    renderHistoryView();
+    renderSettingsView();
+  }
+
+  function switchTab(tab) {
+    activeTab = tab;
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === `view-${tab}`));
+    if (tab === 'graph') renderGraphView();
+    if (tab === 'history') renderHistoryView();
+  }
+
+  // Event bindings
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+  });
+
+  document.querySelectorAll('.profile-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.activeProfile = btn.dataset.profile;
+      saveState();
+      renderAll();
+      showToast(`${state.profiles[state.activeProfile].name} একাউন্ট চালু`);
+    });
+  });
+
+  document.getElementById('entryDate').addEventListener('change', () => {
+    const profile = state.profiles[state.activeProfile];
+    const ex = profile.entries[document.getElementById('entryDate').value];
+    document.getElementById('entryWeight').value = ex ? String(ex.weight) : '';
+    document.getElementById('entryNote').value = ex ? (ex.note || '') : '';
+    document.getElementById('entryFormTitle').textContent = ex ? '✎ এই দিনের ওজন আপডেট করুন' : '➕ আজকের ওজন লিখুন';
+  });
+
+  document.getElementById('saveEntryBtn').addEventListener('click', () => {
+    const dateVal = document.getElementById('entryDate').value;
+    const wVal = parseFloat(document.getElementById('entryWeight').value);
+    const noteVal = document.getElementById('entryNote').value.trim();
+
+    if (!dateVal) {
+      showToast('তারিখ নির্বাচন করুন');
+      return;
+    }
+    if (isNaN(wVal) || wVal < 20 || wVal > 250) {
+      showToast('সঠিক ওজন লিখুন (২০–২৫০ কেজি)');
+      return;
+    }
+    const profile = state.profiles[state.activeProfile];
+    profile.entries[dateVal] = { weight: Math.round(wVal * 10) / 10, note: noteVal };
+    saveState();
+    document.getElementById('entryWeight').value = '';
+    document.getElementById('entryNote').value = '';
+    renderAll();
+    showToast(`${formatWeight(wVal)} কেজি সেভ হয়েছে`);
+  });
+
+  document.querySelectorAll('#rangeChips .chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      activeRange = chip.dataset.range;
+      document.querySelectorAll('#rangeChips .chip').forEach(c => c.classList.toggle('active', c === chip));
+      renderGraphView();
+    });
+  });
+
+  document.querySelectorAll('[data-hfilter]').forEach(chip => {
+    chip.addEventListener('click', () => {
+      historyFilter = chip.dataset.hfilter;
+      document.querySelectorAll('[data-hfilter]').forEach(c => c.classList.toggle('active', c === chip));
+      renderHistoryView();
+    });
+  });
+
+  document.getElementById('saveProfilesBtn').addEventListener('click', () => {
+    const meT = parseFloat(document.getElementById('meTargetInput').value);
+    const meH = parseFloat(document.getElementById('meHeightInput').value);
+    const wfT = parseFloat(document.getElementById('wifeTargetInput').value);
+    const wfH = parseFloat(document.getElementById('wifeHeightInput').value);
+
+    state.profiles.me.name = document.getElementById('meNameInput').value.trim() || 'মাহাবুর মল্লিক';
+    state.profiles.me.target = isNaN(meT) ? null : meT;
+    state.profiles.me.heightCm = isNaN(meH) ? null : meH;
+
+    state.profiles.wife.name = document.getElementById('wifeNameInput').value.trim() || 'সাকসি সুলতানা';
+    state.profiles.wife.target = isNaN(wfT) ? null : wfT;
+    state.profiles.wife.heightCm = isNaN(wfH) ? null : wfH;
+
+    saveState();
+    renderAll();
+    showToast('একাউন্ট সেটিংস সেভ হয়েছে');
+  });
+
+  // Confirm modal
+  document.getElementById('confirmCancelBtn').addEventListener('click', () => {
+    confirmCb = null;
+    document.getElementById('confirmModal').classList.remove('open');
+  });
+  document.getElementById('confirmOkBtn').addEventListener('click', () => {
+    document.getElementById('confirmModal').classList.remove('open');
+    if (confirmCb) {
+      const fn = confirmCb;
+      confirmCb = null;
+      fn();
+    }
+  });
+  document.getElementById('confirmModal').addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) e.currentTarget.classList.remove('open');
+  });
+
+  // Export / Import
+  document.getElementById('exportJsonBtn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `weight_tracker_backup_${getTodayIso()}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast('ব্যাকআপ ডাউনলোড হচ্ছে');
+  });
+
+  document.getElementById('exportCsvBtn').addEventListener('click', () => {
+    let csv = 'Profile,Date,Weight_kg,Status,Note\n';
+    ['me', 'wife'].forEach(key => {
+      const p = state.profiles[key];
+      buildDailySeries(p).forEach(r => {
+        const noteSafe = String(r.note || '').replace(/"/g, '""');
+        csv += `"${p.name}",${r.date},${r.weight.toFixed(1)},${r.isCarried ? 'Carried' : 'Actual'},"${noteSafe}"\n`;
+      });
+    });
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `weight_tracker_${getTodayIso()}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast('CSV ফাইল ডাউনলোড হচ্ছে');
+  });
+
+  document.getElementById('importJsonBtn').addEventListener('click', () => {
+    document.getElementById('importFileInput').click();
+  });
+
+  document.getElementById('importFileInput').addEventListener('change', (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(String(reader.result));
+        if (!parsed || !parsed.profiles) throw new Error('bad');
+        state = parsed;
+        saveState();
+        renderAll();
+        showToast('ব্যাকআপ রিস্টোর হয়েছে');
+      } catch (err) {
+        showToast('ফাইলটি সঠিক নয়');
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  });
+
+  // Init date
+  document.getElementById('entryDate').value = getTodayIso();
+  renderAll();
+})();
+</script>
+</body>
+</html>
